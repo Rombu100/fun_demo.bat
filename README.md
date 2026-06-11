@@ -1,2 +1,3 @@
 # fun_demo.bat
-a safe thing to prank your friends with
+A safe thing to prank your friends with
+IT IS FULLY SAFE!!!
